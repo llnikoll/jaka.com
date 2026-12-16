@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-15T06:35:44+0000",
- "total": 12797,
+ "generado": "2026-12-16T04:34:31+0000",
+ "total": 12791,
  "categorias": [
   {
    "slug": "repuestos",
    "nombre": "Repuestos y aceites",
-   "total": 11722
+   "total": 11717
   },
   {
    "slug": "accesorios",
    "nombre": "Accesorios",
-   "total": 276
+   "total": 275
   },
   {
    "slug": "cubiertas",
    "nombre": "Cubiertas y cámaras",
-   "total": 242
+   "total": 240
   },
   {
    "slug": "baterias",
@@ -45,7 +45,7 @@
   {
    "slug": "hd",
    "nombre": "Indumentaria de seguridad",
-   "total": 567
+   "total": 568
   },
   {
    "slug": "equipate",
