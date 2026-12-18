@@ -1,21 +1,21 @@
 {
- "generado": "2026-12-17T15:56:27+0000",
- "total": 12785,
+ "generado": "2026-12-18T15:56:49+0000",
+ "total": 12774,
  "categorias": [
   {
    "slug": "repuestos",
    "nombre": "Repuestos y aceites",
-   "total": 11720
+   "total": 11702
   },
   {
    "slug": "accesorios",
    "nombre": "Accesorios",
-   "total": 272
+   "total": 273
   },
   {
    "slug": "cubiertas",
    "nombre": "Cubiertas y cámaras",
-   "total": 239
+   "total": 240
   },
   {
    "slug": "baterias",
@@ -35,7 +35,7 @@
   {
    "slug": "kenton",
    "nombre": "Kenton",
-   "total": 58
+   "total": 62
   },
   {
    "slug": "yamaha",
@@ -45,7 +45,7 @@
   {
    "slug": "hd",
    "nombre": "Indumentaria de seguridad",
-   "total": 564
+   "total": 566
   },
   {
    "slug": "equipate",
