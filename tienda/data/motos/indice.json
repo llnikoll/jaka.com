@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-20T15:22:42+0000",
- "total": 12753,
+ "generado": "2026-12-21T19:04:32+0000",
+ "total": 12752,
  "categorias": [
   {
    "slug": "repuestos",
@@ -10,7 +10,7 @@
   {
    "slug": "accesorios",
    "nombre": "Accesorios",
-   "total": 271
+   "total": 270
   },
   {
    "slug": "cubiertas",
