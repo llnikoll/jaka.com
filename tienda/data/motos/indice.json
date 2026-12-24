@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-23T16:38:41+0000",
+ "generado": "2026-12-24T16:31:11+0000",
  "total": 12719,
  "categorias": [
   {
    "slug": "repuestos",
    "nombre": "Repuestos y aceites",
-   "total": 11668
+   "total": 11666
   },
   {
    "slug": "accesorios",
@@ -15,7 +15,7 @@
   {
    "slug": "cubiertas",
    "nombre": "Cubiertas y cámaras",
-   "total": 241
+   "total": 240
   },
   {
    "slug": "baterias",
@@ -35,7 +35,7 @@
   {
    "slug": "kenton",
    "nombre": "Kenton",
-   "total": 59
+   "total": 62
   },
   {
    "slug": "yamaha",
