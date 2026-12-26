@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T16:35:53+0000",
- "total": 12702,
+ "generado": "2026-12-26T15:50:18+0000",
+ "total": 12706,
  "categorias": [
   {
    "slug": "repuestos",
@@ -15,7 +15,7 @@
   {
    "slug": "cubiertas",
    "nombre": "Cubiertas y cámaras",
-   "total": 240
+   "total": 243
   },
   {
    "slug": "baterias",
@@ -45,7 +45,7 @@
   {
    "slug": "hd",
    "nombre": "Indumentaria de seguridad",
-   "total": 550
+   "total": 551
   },
   {
    "slug": "equipate",
