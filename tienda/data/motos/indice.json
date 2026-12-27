@@ -1,16 +1,16 @@
 {
- "generado": "2026-12-26T15:50:18+0000",
- "total": 12706,
+ "generado": "2026-12-27T16:12:44+0000",
+ "total": 12702,
  "categorias": [
   {
    "slug": "repuestos",
    "nombre": "Repuestos y aceites",
-   "total": 11656
+   "total": 11651
   },
   {
    "slug": "accesorios",
    "nombre": "Accesorios",
-   "total": 267
+   "total": 268
   },
   {
    "slug": "cubiertas",
@@ -20,7 +20,7 @@
   {
    "slug": "baterias",
    "nombre": "Baterías",
-   "total": 39
+   "total": 38
   },
   {
    "slug": "herramientas",
@@ -45,7 +45,7 @@
   {
    "slug": "hd",
    "nombre": "Indumentaria de seguridad",
-   "total": 551
+   "total": 552
   },
   {
    "slug": "equipate",
