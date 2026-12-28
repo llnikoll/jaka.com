@@ -1,11 +1,11 @@
 {
- "generado": "2026-12-27T16:12:44+0000",
- "total": 12702,
+ "generado": "2026-12-28T20:10:55+0000",
+ "total": 12704,
  "categorias": [
   {
    "slug": "repuestos",
    "nombre": "Repuestos y aceites",
-   "total": 11651
+   "total": 11650
   },
   {
    "slug": "accesorios",
@@ -35,7 +35,7 @@
   {
    "slug": "kenton",
    "nombre": "Kenton",
-   "total": 58
+   "total": 62
   },
   {
    "slug": "yamaha",
@@ -45,7 +45,7 @@
   {
    "slug": "hd",
    "nombre": "Indumentaria de seguridad",
-   "total": 552
+   "total": 551
   },
   {
    "slug": "equipate",
